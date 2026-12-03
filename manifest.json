@@ -1,0 +1,1629 @@
+{
+ "format": "quiddity-corpus-manifest/1",
+ "sets": {
+  "build123d": {
+   "description": "build123d documentation example",
+   "licence": "Apache-2.0",
+   "files": 1,
+   "parts": 1,
+   "assemblies": 0,
+   "semantic_pmi_files": 0
+  },
+  "cadgenbench": {
+   "description": "Generated CADGenBench submissions",
+   "licence": "Apache-2.0",
+   "files": 2,
+   "parts": 2,
+   "assemblies": 0,
+   "semantic_pmi_files": 0
+  },
+  "cadgenbench_inputs": {
+   "description": "CADGenBench public editing inputs",
+   "licence": "ODC-BY",
+   "files": 8,
+   "parts": 8,
+   "assemblies": 0,
+   "semantic_pmi_files": 0
+  },
+  "caxif": {
+   "description": "Public CAx-IF sample",
+   "licence": "none stated at the source",
+   "files": 1,
+   "parts": 1,
+   "assemblies": 0,
+   "semantic_pmi_files": 1
+  },
+  "freecad": {
+   "description": "FreeCAD parts library",
+   "licence": "CC-BY-3.0; two files also CC BY-SA 4.0",
+   "files": 18,
+   "parts": 16,
+   "assemblies": 2,
+   "semantic_pmi_files": 0
+  },
+  "gramel": {
+   "description": "The author's own turned parts",
+   "licence": "Apache-2.0",
+   "files": 3,
+   "parts": 3,
+   "assemblies": 0,
+   "semantic_pmi_files": 0
+  },
+  "gramil_assembly": {
+   "description": "Gramil marking gauge assembly",
+   "licence": "Open Community License v1 (OCL v1)",
+   "files": 1,
+   "parts": 0,
+   "assemblies": 1,
+   "semantic_pmi_files": 0
+  },
+  "inventory_refusal": {
+   "description": "MFCAD++ invalid or open inputs",
+   "licence": "CC BY",
+   "files": 2,
+   "parts": 2,
+   "assemblies": 0,
+   "semantic_pmi_files": 0
+  },
+  "kth": {
+   "description": "Public KTH sample",
+   "licence": "none stated at the source",
+   "files": 1,
+   "parts": 0,
+   "assemblies": 1,
+   "semantic_pmi_files": 1
+  },
+  "mfcadpp": {
+   "description": "MFCAD++ test-split subset",
+   "licence": "CC BY",
+   "files": 40,
+   "parts": 40,
+   "assemblies": 0,
+   "semantic_pmi_files": 0
+  },
+  "mfcadpp_holdout": {
+   "description": "MFCAD++ held-out set",
+   "licence": "CC BY",
+   "files": 33,
+   "parts": 33,
+   "assemblies": 0,
+   "semantic_pmi_files": 0
+  },
+  "mfcadpp_regressions": {
+   "description": "MFCAD++ regression cases",
+   "licence": "CC BY",
+   "files": 1,
+   "parts": 1,
+   "assemblies": 0,
+   "semantic_pmi_files": 0
+  },
+  "nist": {
+   "description": "NIST MBE PMI test cases, AP203 geometry-only variants",
+   "licence": "NIST: no restrictions, acknowledgement requested",
+   "files": 10,
+   "parts": 10,
+   "assemblies": 0,
+   "semantic_pmi_files": 0
+  },
+  "nist_ap242": {
+   "description": "NIST MBE PMI test cases, AP242 with semantic and graphical PMI",
+   "licence": "US federal government work, not subject to copyright in the US",
+   "files": 15,
+   "parts": 15,
+   "assemblies": 0,
+   "semantic_pmi_files": 15
+  },
+  "occt": {
+   "description": "Open CASCADE Technology sample data",
+   "licence": "LGPL-2.1 with the Open CASCADE exception",
+   "files": 1,
+   "parts": 1,
+   "assemblies": 0,
+   "semantic_pmi_files": 0
+  },
+  "text_to_cad": {
+   "description": "STEP exports of text-to-cad's example and assembly models",
+   "licence": "MIT",
+   "files": 10,
+   "parts": 8,
+   "assemblies": 2,
+   "semantic_pmi_files": 0
+  },
+  "ttt_inputs": {
+   "description": "Too Tall Toby / build123d sheet-metal hanger",
+   "licence": "Apache-2.0",
+   "files": 1,
+   "parts": 1,
+   "assemblies": 0,
+   "semantic_pmi_files": 0
+  }
+ },
+ "files": [
+  {
+   "file": "build123d/nema-17-bracket.step",
+   "set": "build123d",
+   "sha256": "bc7b546d7062b56d93ad3a82fc90f25aa44e3930a9e98bdc93c5d409e4a84c2d",
+   "bytes": 165860,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "cadgenbench/flanged_spool_132.step",
+   "set": "cadgenbench",
+   "sha256": "58dfe8a594a5afe64652ea127807ad6141812e2e1d2556d429f6a42e4ec46747",
+   "bytes": 311346,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "cadgenbench/threaded_connector_109.step",
+   "set": "cadgenbench",
+   "sha256": "301cb3ce914fa28c68e3cc324d22a9b6e8ee119c7c76797e7d7052de7bccdcff",
+   "bytes": 2290658,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "cadgenbench_inputs/cgb202.step.gz",
+   "set": "cadgenbench_inputs",
+   "sha256": "b933428be9151d702b564d5520727a32332be63e4ba66cf354eb2780f6377f7f",
+   "sha256_uncompressed": "661210dec702f8347603884bec0476da0a1af5376a55bf842c45ba25181e2860",
+   "bytes": 4177526,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "cadgenbench_inputs/cgb203.step",
+   "set": "cadgenbench_inputs",
+   "sha256": "2a029868cd4517774379695ec5c5928a98a7d10ff999520c0dbce6c3cf79935e",
+   "bytes": 3763600,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "cadgenbench_inputs/cgb207.step",
+   "set": "cadgenbench_inputs",
+   "sha256": "0b2c689b1ec09c362c334a9b6c9714a5e4d658295f7f16078f5588472721dd26",
+   "bytes": 2173702,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "cadgenbench_inputs/cgb217.step.gz",
+   "set": "cadgenbench_inputs",
+   "sha256": "5156ed29690080bb9a9aa59ac1b727b3871b83e9af81178a119841d10b29ccc0",
+   "sha256_uncompressed": "dbced691a5f8558611d55978d11660667d60de7adf83869fb9c2cb0e05438c51",
+   "bytes": 451433,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "cadgenbench_inputs/cgb241.step",
+   "set": "cadgenbench_inputs",
+   "sha256": "80fb0fbffea33913b71ac99af89b14bc2930b0f8d3cd9d454aea54d986213a7d",
+   "bytes": 1792836,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "cadgenbench_inputs/cgb242.step.gz",
+   "set": "cadgenbench_inputs",
+   "sha256": "74c48cccaa9fbbb14c4708c7a7290da109da29205cb5c6853faf63f364ff3144",
+   "sha256_uncompressed": "543d217a6913a3009946192e775a25475c4cd4b1def66c12ff8942030809d848",
+   "bytes": 1455248,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "cadgenbench_inputs/cgb243.step.gz",
+   "set": "cadgenbench_inputs",
+   "sha256": "347489379f940cf5157d5252115b08cf1f6d0038b842c490f7ac4d74799dcd5e",
+   "sha256_uncompressed": "4d57202dd151423930d469be8d5d76c508aae127dbf7c5530790cdc23fe629f0",
+   "bytes": 974271,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "cadgenbench_inputs/cgb245.step",
+   "set": "cadgenbench_inputs",
+   "sha256": "034d4dec7b699002d09eb45de66bd5e6971a91304589e67b105df0cbb7e40084",
+   "bytes": 1688546,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "caxif/pdi_0_e5-242.stp",
+   "set": "caxif",
+   "sha256": "1364eff92f36506a85555a300623d583b3648746d71cf66e342278b666f73642",
+   "bytes": 73393,
+   "schema": "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 4 1 4 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": true
+  },
+  {
+   "file": "freecad/bearing-608zz.step",
+   "set": "freecad",
+   "sha256": "45246a4cf1bc63c8186ad8de22a74f44a63aecb450294356592c321bf281e3d3",
+   "bytes": 39363,
+   "schema": "AUTOMOTIVE_DESIGN_CC2 { 1 2 10303 214 -1 1 5 4 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "freecad/bearing-lm10uu.step",
+   "set": "freecad",
+   "sha256": "e37e54ea1d82012caf60b181a140e8ae30be707473f438b937729d9edd2f536d",
+   "bytes": 49738,
+   "schema": "AUTOMOTIVE_DESIGN_CC2 { 1 2 10303 214 -1 1 5 4 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "freecad/corner-bracket-2020.step",
+   "set": "freecad",
+   "sha256": "25e3fbc171f13e1a96258ab084b2d8134a737ebd34098a312e297344481af348",
+   "bytes": 132515,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "freecad/gantry-plate.step",
+   "set": "freecad",
+   "sha256": "d936ffdb6d4454e20d12dbfced4d1e6919f55af160b0aac447860457bc623960",
+   "bytes": 489072,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "freecad/gt2-pulley.stp",
+   "set": "freecad",
+   "sha256": "58e39331601d2f09509d7587974950303871e52e3a0a7969554fee187da84f3a",
+   "bytes": 355213,
+   "schema": "AUTOMOTIVE_DESIGN_CC2 { 1 2 10303 214 -1 1 5 4 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "freecad/hex-standoff-m3.step",
+   "set": "freecad",
+   "sha256": "2cab3c2ecf765ccbebd64363e76dd80420043d9887483e8db494c10ad1f731bd",
+   "bytes": 37757,
+   "schema": "AUTOMOTIVE_DESIGN_CC2 { 1 2 10303 214 -1 1 5 4 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "freecad/hirth-joint.step",
+   "set": "freecad",
+   "sha256": "0ee093e5e3078235835555131b34c78a7a0e7112125cebbd97ed681c0e1ec656",
+   "bytes": 507170,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "freecad/l-plate-5-holes.step",
+   "set": "freecad",
+   "sha256": "c38dd6fc5132cee0d660daad78eda3a7928cc4ea2c5b04bbd97443312de6a90b",
+   "bytes": 85934,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "freecad/lm8uu.step",
+   "set": "freecad",
+   "sha256": "1e2fb3226e6df8be982b76e1101e0a8bd2bf2db09a29ea3842beca4c3d29a1a0",
+   "bytes": 42778,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "assembly",
+   "assembly_usages": 2,
+   "semantic_pmi": false
+  },
+  {
+   "file": "freecad/nema17-mount-bracket.step",
+   "set": "freecad",
+   "sha256": "ee28ab7d424d166a28d2e92eabe38c1a5dab59d0ca169cd2e3516e0e8015af41",
+   "bytes": 164716,
+   "schema": "AUTOMOTIVE_DESIGN_CC2 { 1 2 10303 214 -1 1 5 4 }",
+   "kind": "part",
+   "assembly_usages": 1,
+   "semantic_pmi": false
+  },
+  {
+   "file": "freecad/retaining-ring-din471-m10.step",
+   "set": "freecad",
+   "sha256": "33cbdfc2e7884233c66b9d792b4e9a9dc4985966d7551c71d86f45d522ff3e8d",
+   "bytes": 54902,
+   "schema": "AUTOMOTIVE_DESIGN_CC2 { 1 2 10303 214 -1 1 5 4 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "freecad/shf08.step",
+   "set": "freecad",
+   "sha256": "1f23fb4d766f0d7424bd1200c30c0d92117da96d4ada4fc320bfe8913e67d7dd",
+   "bytes": 123065,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 1,
+   "semantic_pmi": false
+  },
+  {
+   "file": "freecad/sk08.step",
+   "set": "freecad",
+   "sha256": "bb89218f5cd90ce713b08359d4d719f4297483039ef55d2abb33eb5af65d9cd5",
+   "bytes": 81426,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "freecad/sprocket-iso606-z08.step",
+   "set": "freecad",
+   "sha256": "c5f02d13043d47bcb447f3b80a7aa00f864263e268418db42d0de95b0b5d32fa",
+   "bytes": 580327,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "freecad/t8-flange-nut.step",
+   "set": "freecad",
+   "sha256": "e62fa7316f034ff98adf3ba701b6bbbabf05786d037af2279e46abb422c8d427",
+   "bytes": 675646,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "freecad/t8-housing-bracket.step",
+   "set": "freecad",
+   "sha256": "a40963b851c4d64dae6d251461883a02c3650b4467e4087b9250a65bb99f1b74",
+   "bytes": 63261,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "freecad/vslot-2020x50.step",
+   "set": "freecad",
+   "sha256": "ade2faa9698f0be1c6499bedc8c77caa862c86622fdb7a1d05d304a328c21153",
+   "bytes": 233736,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 1,
+   "semantic_pmi": false
+  },
+  {
+   "file": "freecad/vslot-20x20-100.step",
+   "set": "freecad",
+   "sha256": "9c98f6a68872f4ed5f1cc2b514cf3e70ded179b4c1c90a4761adcef3903e874f",
+   "bytes": 183394,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "assembly",
+   "assembly_usages": 18,
+   "semantic_pmi": false
+  },
+  {
+   "file": "gramel/GRM-03_thumbwheel_drive_screw.step",
+   "set": "gramel",
+   "sha256": "b4d455810969ee6644e73f3ee0576b43dc0937eeb2589a4383c931d126b6d285",
+   "bytes": 30281,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "gramel/GRM-05_depth_lock_bolt.step",
+   "set": "gramel",
+   "sha256": "73c7ee3e136a78cfb4acf42e8bbfdc75e949ea4d9f55be10ce05441595e13892",
+   "bytes": 18466,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "gramel/string_post.step",
+   "set": "gramel",
+   "sha256": "7b7f1a4bf407ef7599d58e126e43e95f50d165212ed21bf6b2fc716d14bfdf85",
+   "bytes": 203597,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "gramil_assembly/gramil-assembly.step",
+   "set": "gramil_assembly",
+   "sha256": "49a5b403a4b2b87d258efa9384fa18b5ef8290be818e2fa09e5922599d26ed4d",
+   "bytes": 589540,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "assembly",
+   "assembly_usages": 24,
+   "semantic_pmi": false
+  },
+  {
+   "file": "inventory_refusal/13975.step.gz",
+   "set": "inventory_refusal",
+   "sha256": "c3936be1348c5b4b3a0f10eade3b2ec443d65673eee474fc81ef62b021de8ce2",
+   "sha256_uncompressed": "20226562f507df001a322a3eccde6826690598ed97798d5e81be2dc2b058dd8c",
+   "bytes": 11685,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "inventory_refusal/14052.step.gz",
+   "set": "inventory_refusal",
+   "sha256": "f90ce552752607579c55866a2015d42c371c3984e39d2cc6faf3034505bf08e5",
+   "sha256_uncompressed": "91456bd801b9ebc6f8f13c8b19aba71e9dea2b7a7426f86fa56bafc17c13afef",
+   "bytes": 15500,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "kth/T1_cutting_tool_assembly_100_AP242.stp",
+   "set": "kth",
+   "sha256": "97794346ade7dbf003bbdbd8817aab89361a39d0a2fa50f350504a3e5fa95627",
+   "bytes": 1509861,
+   "schema": "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM",
+   "kind": "assembly",
+   "assembly_usages": 10,
+   "semantic_pmi": true
+  },
+  {
+   "file": "mfcadpp/1000.step",
+   "set": "mfcadpp",
+   "sha256": "669d2c5e678a84b216eb877101f87875a32d3cb9869d473391f85d57099ea180",
+   "bytes": 189458,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10000.step",
+   "set": "mfcadpp",
+   "sha256": "5c37a23fd7b9f680d789246802a5bf2de15b7533abb42eec1e37b16494afaa56",
+   "bytes": 90171,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10007.step",
+   "set": "mfcadpp",
+   "sha256": "ad95c3b0af77116dcc223cd67747767380f8f705194f9bcc3d004f67467cad59",
+   "bytes": 124112,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10020.step",
+   "set": "mfcadpp",
+   "sha256": "88310a9fa7901ff2eff93ce8467f29e7298c86315d8f8b1f76b741c0f90f2087",
+   "bytes": 209787,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10033.step",
+   "set": "mfcadpp",
+   "sha256": "d3501c8c991affa2393435a2aecdcae20f151d0b584089bbc25d191a16868bc6",
+   "bytes": 87273,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10038.step",
+   "set": "mfcadpp",
+   "sha256": "23517c641de281f5ec22c016ef006e00ffc77a3b28b0cb6bd7a8fea57701a90f",
+   "bytes": 210809,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/1004.step",
+   "set": "mfcadpp",
+   "sha256": "5a7cfcf49a1d175262c7ae9598574da08ca5e2d86317acc331d628701e137b54",
+   "bytes": 96837,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10046.step",
+   "set": "mfcadpp",
+   "sha256": "fc891f27e0be19cccbccfc405646074871ea4e1e8eaaa758e2254656c552567c",
+   "bytes": 122815,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10047.step",
+   "set": "mfcadpp",
+   "sha256": "c92969cd4eac72e5e9efb2ee8e8bf0d62a3571a77a1413a77387253d466e7f86",
+   "bytes": 116268,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10049.step",
+   "set": "mfcadpp",
+   "sha256": "9b831e372dbe2890bed04cadd1b2f6ea4f732ddd4a6b7545a410eeab67d9779f",
+   "bytes": 122304,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10060.step",
+   "set": "mfcadpp",
+   "sha256": "a1b36cacf4225411aac4f190e60ef7e2425c398dea12856b6a546b22d4345f23",
+   "bytes": 118091,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10063.step",
+   "set": "mfcadpp",
+   "sha256": "b3c3ca453dc2e3b49e0c6a452ac2b34635e4d89f8e874de94158a3909468759b",
+   "bytes": 137421,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/1007.step",
+   "set": "mfcadpp",
+   "sha256": "9164edc860b394b7a3c9eef4ebd205badfce8fd0b03d2626dceaa2c578684dd2",
+   "bytes": 96197,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10077.step",
+   "set": "mfcadpp",
+   "sha256": "511a84d59a1eaf72303d8f9d150a7c3b043ac6f93ff9fac14d4618fcd3e92ee4",
+   "bytes": 88090,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/1008.step",
+   "set": "mfcadpp",
+   "sha256": "246adf991192a4c4290932007860fb4e04b9720aba793eb3ac6a949b7e947bd8",
+   "bytes": 51397,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10092.step",
+   "set": "mfcadpp",
+   "sha256": "b9470b92ad910bc9eb37bea723737cfe29dc29a7d2b90ccf115ed246d499d461",
+   "bytes": 127444,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10096.step",
+   "set": "mfcadpp",
+   "sha256": "0dd4b33b42c69db9442b27ee49f160cbd054dc7ea9fbfdc2024cd14c6907c074",
+   "bytes": 148088,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10098.step",
+   "set": "mfcadpp",
+   "sha256": "4069220db61e503e17d24f045d7f26dd89522be59534f16bd0765a32bd3fc590",
+   "bytes": 128346,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10101.step",
+   "set": "mfcadpp",
+   "sha256": "4071566f601d289e9987213a8fd56c4281506b3f44c78a171d02939f86c91f49",
+   "bytes": 109150,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10103.step",
+   "set": "mfcadpp",
+   "sha256": "d165fab2c375af9e3ddd73f95fc7d8094954db6e45967f1d0ee503a2b6a7baed",
+   "bytes": 164198,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10119.step",
+   "set": "mfcadpp",
+   "sha256": "4273d2baaba4402420370bef6ebd34a4fc03b78506295581a57aa8a37218d97d",
+   "bytes": 114549,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10127.step",
+   "set": "mfcadpp",
+   "sha256": "477412d7adc7c5a61048c6485bb3f42396dd44aca23761c60b3215470e67f5d8",
+   "bytes": 117986,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/1013.step",
+   "set": "mfcadpp",
+   "sha256": "cf60fc55069e7a70590d7328808169723930faef1b9c7060717ff4b8060e435e",
+   "bytes": 149472,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10131.step",
+   "set": "mfcadpp",
+   "sha256": "90e9260ef6847751b9285314229bc18b593c44f9dfaff154604efe96e90c84cc",
+   "bytes": 61202,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10138.step",
+   "set": "mfcadpp",
+   "sha256": "1f3ee4cdb9690bbae4635a5b976550295d38c40687905d95d8022b55b91c456e",
+   "bytes": 147981,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10146.step",
+   "set": "mfcadpp",
+   "sha256": "8b6a5959e000ff25de9bcf97025b8552e6f54609eb21d0ccd567ad1509697ad2",
+   "bytes": 97030,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10155.step",
+   "set": "mfcadpp",
+   "sha256": "dfcd4d15c66f08c3483ccdb73119104ea815acb9e28f1273950e59682bc8aac3",
+   "bytes": 150317,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10156.step",
+   "set": "mfcadpp",
+   "sha256": "7a4593094940f4afda1bb9f25855d33e24ce0f6f0739f56f4dd8a12b26eddc11",
+   "bytes": 137032,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10163.step",
+   "set": "mfcadpp",
+   "sha256": "1985e7ec6b8bc83f39af670155b2659b2b3f10bfccf76d438c8f08bb0402f491",
+   "bytes": 156705,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10167.step",
+   "set": "mfcadpp",
+   "sha256": "fa26ed75ac96518c1d8964799321270b48b709fbc43afd396452bd9867bd7d89",
+   "bytes": 172595,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/1017.step",
+   "set": "mfcadpp",
+   "sha256": "8740d288d9031af4756159d61bb8c179e5be18c07ae07c059205cfb17469202c",
+   "bytes": 74018,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10170.step",
+   "set": "mfcadpp",
+   "sha256": "aa34b9b5ba6bb45bcb176dfccc4f9d94c01914142e35421eee6a4552a7490dbd",
+   "bytes": 89124,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10190.step",
+   "set": "mfcadpp",
+   "sha256": "25f752ce3fb1477b1db2df5d036075cc14fe26a6c9cc96a0d12599a6aea3cda0",
+   "bytes": 131507,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10212.step",
+   "set": "mfcadpp",
+   "sha256": "20de40173fe108277fcd5c5c4ee4d8486d2470d036aeadd9e4f31aaa8d9ce2ff",
+   "bytes": 96979,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10224.step",
+   "set": "mfcadpp",
+   "sha256": "4d383baf1d39ae90f6959b744c58607ece15126bd26a9c039c1c42b5a5218a7d",
+   "bytes": 104251,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10245.step",
+   "set": "mfcadpp",
+   "sha256": "c8f384c54ae25dc537028bd493c7347fa67d298d5954e3dccf94b3d2b0dd0f3a",
+   "bytes": 97883,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10247.step",
+   "set": "mfcadpp",
+   "sha256": "5252edd399055ef7b16c7bcd0a47fe3063dc161c9306446f73372ee6e7814a76",
+   "bytes": 121981,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10252.step",
+   "set": "mfcadpp",
+   "sha256": "da44c719d3343fb824a2f39af75c794fe4ec4698bc911acd6a1faa1daec198c7",
+   "bytes": 77799,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10255.step",
+   "set": "mfcadpp",
+   "sha256": "324d912c89adbe25a94669454d756c8fbbaa0aa37d76b90333d4f9e8e84160d9",
+   "bytes": 148101,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp/10278.step",
+   "set": "mfcadpp",
+   "sha256": "2e974154e0f285c18c5aeb8761841e025e8c02c4c94eb8bd364398b8f202b777",
+   "bytes": 72804,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/118.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "c300e6f91742d1f811fba99cb6640da33683e98e420df8147141f5c171cc785e",
+   "bytes": 159585,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/119.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "3ede6a86f773f2ef4218c6d0881f16049f2a165cdb1eb0b3ab90f7da57e41ab4",
+   "bytes": 81103,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/163.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "af3b6fef1ff0a6a08fcb765e11e26171f47cbba2a2a2335eb2eda2b57b14750e",
+   "bytes": 133184,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/16943.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "fa2723e9a094d0d07ce588be2924c7005f875e90fa7b6c79e5c6d63e67a7c4b0",
+   "bytes": 114489,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/18016.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "267afb3d42dc146a389934719bc1de18b438fdf95c2f8e9dd24f4a3ffef50b64",
+   "bytes": 59654,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/181.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "a76cd50002206153709b892ba65e0be2c3474fc7df38e33521be345a5f10fac7",
+   "bytes": 94744,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/182.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "cf1a0bf3164d071cfd102a0a1f3efe60e3ef0ebcc03184a7eaae65a78e7052dd",
+   "bytes": 66216,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/183.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "16d92b1693827ffa31c01c2204378e9fb51c647cd15d6288bb4b1ad0c568322f",
+   "bytes": 132457,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/196.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "6f496f7981be0c8c84bdccf707b0ad63145761b95799d793c012e2e5866fab04",
+   "bytes": 150796,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/200.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "6e2873fe7eeae0cf27178117b3de0436d03464c5897ee251e78801bc4410a7d0",
+   "bytes": 65292,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/20273.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "c4684e5b6ee29431cadf4c5584f30c2ea6b421903dfda04260b30316ccef1ac8",
+   "bytes": 105289,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/203.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "9f82025b516c8eb37910c5c05ba842f6a924e6dddd8422d1b57bb3f4fb266686",
+   "bytes": 82062,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/205.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "1fa118bec6073df2463ab8bf07800a2f524447c93a4fb5b9786e4a4ec210abf9",
+   "bytes": 46657,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/229.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "83e252b9d4e936268124a976dd3e605995c0b798bbd3441ab46c2cb623c85c74",
+   "bytes": 80473,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/238.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "723abca859b3564c1614d49519f6eedab68eb633af296103d6573ec797030849",
+   "bytes": 82476,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/244.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "053ae89dd4b9d20115229a05e86a3c199ecb44dd22c995dab39b72676c19712b",
+   "bytes": 70692,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/257.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "327b93792b6ff7961ee923d5d7ab9c8f098d8efc601d871bb08f035145a54eb3",
+   "bytes": 110125,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/265.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "236d20f2bccd93353006f1a08835446aef03ed48a656ecead73ea730a9586605",
+   "bytes": 124396,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/274.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "9fc6dd58170a1b75575182e9f882791e87c35a7a2ee4f71e60df06b8dfd473ef",
+   "bytes": 103841,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/275.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "18a1e1fc58a1da7db47491f0c0ff297d5c2887377294849f6147c3a4db6ac2ae",
+   "bytes": 155704,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/317.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "827385f00aa992faed2925956f7a5459c0868720d3567be52a4b511b91422e71",
+   "bytes": 109082,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/340.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "9f83718ddcb45234efdf1013010180079303454b7d2a33d2c1850afa4124f5e0",
+   "bytes": 67587,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/363.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "f2395c4933b21a7e65e889737c0c683abd825336881cd8c227352bfe64e87bdc",
+   "bytes": 100800,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/388.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "83ab0e7a04b1fae5c55251aa60f1d7a2ee6b08c049c3483dd1ac240ae13386cf",
+   "bytes": 141789,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/408.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "0b8a39b594b3533461788a2755e84b8b56545133f77da279f0f57b18b1a182ee",
+   "bytes": 106293,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/419.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "d4356c584a02d33f8b9edcd601dbd51f0078ab3b2e11e16f85e145d3d59c6ea9",
+   "bytes": 105560,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/464.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "c63186c9e2d05cc1647de0ac56799e8bac428daf3f334feb21109f06b4c67854",
+   "bytes": 156335,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/467.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "13cbdce2f410e033d0341fb14206a4e2f47a821574d0e4f0de9559400ba03268",
+   "bytes": 220133,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/471.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "fb52b6ed8638989bfcb8de5e80a4a852ea42218b2665b96de917404210c7a5c6",
+   "bytes": 97377,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/483.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "b30a1b3af604ca03100e9090b0e638302db5b90f39a58ccb520fbd6364bde222",
+   "bytes": 109940,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/498.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "d906582aa4adbdd3870cb5fd51676a548f5f1a62ce236c861de9c6d2c9b305e0",
+   "bytes": 106428,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/520.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "f63dd97d11972bd6e855dc0b518df24432ab710a71246cca8163a0ede23d9ea0",
+   "bytes": 143621,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_holdout/808.step",
+   "set": "mfcadpp_holdout",
+   "sha256": "ce530623be12b4a9c79316830039999a80dd9d547665005e25d3fc8532948e0c",
+   "bytes": 174545,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "mfcadpp_regressions/11512.step",
+   "set": "mfcadpp_regressions",
+   "sha256": "5dc3ff1ba7307846c534650ac0c0c2ae1442cd51f29fb0a028a63a1ecd041e67",
+   "bytes": 159000,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "nist/nist_ctc_01_asme1_rd.stp",
+   "set": "nist",
+   "sha256": "e081d518484d5c708c6729353237f94a7d97da2b74a10d60d4c0d146d67a5855",
+   "bytes": 235171,
+   "schema": "AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF { 1 0 10303 403 2 1 2}",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "nist/nist_ctc_02_asme1_rc.stp",
+   "set": "nist",
+   "sha256": "e6df6d0ed68fd8a91bd3f8360c7047f2af3d61068b89050d84423fe8ddb93bcf",
+   "bytes": 1154600,
+   "schema": "AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF { 1 0 10303 403 2 1 2 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "nist/nist_ctc_03_asme1_rc.stp",
+   "set": "nist",
+   "sha256": "95a775b1acdbc34de11319cb83b4cf6c6fdd7de8cbfc4af2d0afe5d3565cfdf8",
+   "bytes": 252128,
+   "schema": "AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF { 1 0 10303 403 2 1 2}",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "nist/nist_ctc_04_asme1_rd.stp",
+   "set": "nist",
+   "sha256": "cdb59a085a3364941b881f96b511265a7cb5f6e94180c4426bdc3025481f405a",
+   "bytes": 793048,
+   "schema": "AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF { 1 0 10303 403 3 1 4}",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "nist/nist_ctc_05_asme1_rd.stp",
+   "set": "nist",
+   "sha256": "5140b8f41fa1d0a069ea978e28c92a597f47220d0a11e667b79ff5f7c7243b86",
+   "bytes": 326817,
+   "schema": "AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF { 1 0 10303 403 2 1 2 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "nist/nist_ftc_06_asme1_rd.stp",
+   "set": "nist",
+   "sha256": "5e30f0903f9470c14a98e70395ca005fe90bcd3fb704c381a80a69958838f169",
+   "bytes": 222799,
+   "schema": "AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF { 1 0 10303 403 2 1 2}",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "nist/nist_ftc_07_asme1_rd.stp",
+   "set": "nist",
+   "sha256": "a0bc551656780b26d7a0ee1beedbc07d43f41efa092f74f3c2d8383417f04481",
+   "bytes": 402531,
+   "schema": "CONFIG_CONTROL_DESIGN",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "nist/nist_ftc_08_asme1_rc.stp",
+   "set": "nist",
+   "sha256": "4b7011b0b86cf6301058aa954b76a9587d23478b6dee2660f4a80caf0dfe8b73",
+   "bytes": 450741,
+   "schema": "AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF { 1 0 10303 403 3 1 4}",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "nist/nist_ftc_09_asme1_rd.stp",
+   "set": "nist",
+   "sha256": "e29c09bd2d454601ff1a0d77c4c4ffaf2ed78eee71031ce49f7b7bb5a6d1d4e8",
+   "bytes": 263916,
+   "schema": "AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF { 1 0 10303 403 2 1 2 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "nist/nist_ftc_10_asme1_rb.stp",
+   "set": "nist",
+   "sha256": "2bd726f9fe86aeb96ab517ce876e5696e7951310df5c4fbca36276d65879067b",
+   "bytes": 323601,
+   "schema": "CONFIG_CONTROL_DESIGN",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "nist_ap242/nist_ctc_01_asme1_ap242.stp",
+   "set": "nist_ap242",
+   "sha256": "85a5752da05f53c456ca3a9e038c90358e1d5a3141d1f0d6e5f0970f2356e821",
+   "bytes": 396445,
+   "schema": "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 1 1 4 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": true
+  },
+  {
+   "file": "nist_ap242/nist_ctc_02_asme1_ap242.stp",
+   "set": "nist_ap242",
+   "sha256": "99a0a2079ddeb64d05c2432cbe931fa17c89da60d8b0bcb0b11bd0ed94fa2e68",
+   "bytes": 1981342,
+   "schema": "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 3 1 4 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": true
+  },
+  {
+   "file": "nist_ap242/nist_ctc_03_asme1_ap242.stp",
+   "set": "nist_ap242",
+   "sha256": "196b665776e759282f80fc8fb27d7bceb995df77cf78b7ce48347535a4d6cb5f",
+   "bytes": 673846,
+   "schema": "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 3 1 4 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": true
+  },
+  {
+   "file": "nist_ap242/nist_ctc_04_asme1_ap242.stp",
+   "set": "nist_ap242",
+   "sha256": "20b43b54ce25d4ed17cff794084c406e831c687f5b62471d3371eef33669e355",
+   "bytes": 1287291,
+   "schema": "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 1 1 4 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": true
+  },
+  {
+   "file": "nist_ap242/nist_ctc_05_asme1_ap242.stp",
+   "set": "nist_ap242",
+   "sha256": "59bbc09a34621c03106e4c1b2a5bc909fdb67463117c16c4965ee7a6fe5c1521",
+   "bytes": 878030,
+   "schema": "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF {1 0 10303 442 1 1 4 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": true
+  },
+  {
+   "file": "nist_ap242/nist_ftc_06_asme1_ap242-e2.stp",
+   "set": "nist_ap242",
+   "sha256": "b87afb7f25adc0d44d12e182209d50f0b085b533c0742fb8ffd58f4c87403447",
+   "bytes": 1971192,
+   "schema": "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 3 1 4 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": true
+  },
+  {
+   "file": "nist_ap242/nist_ftc_07_asme1_ap242-e2.stp",
+   "set": "nist_ap242",
+   "sha256": "aa8115c12e12a99cc439477cbfd222916f9ec629fbb3c9002b18e0c264c9a892",
+   "bytes": 1478375,
+   "schema": "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 3 1 4 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": true
+  },
+  {
+   "file": "nist_ap242/nist_ftc_08_asme1_ap242-e2.stp",
+   "set": "nist_ap242",
+   "sha256": "7b9283b4288d152fd181d76c39285d7c79fbba34fda1e14a41ac4a983f6d68b3",
+   "bytes": 4722264,
+   "schema": "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 3 1 4 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": true
+  },
+  {
+   "file": "nist_ap242/nist_ftc_10_asme1_ap242-e2.stp",
+   "set": "nist_ap242",
+   "sha256": "9d7711f48e81831c5d1838fdac5c11c0de1aa9b61f3c1d67930a7638b3b25e69",
+   "bytes": 1879881,
+   "schema": "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 3 1 4 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": true
+  },
+  {
+   "file": "nist_ap242/nist_ftc_11_asme1_ap242-e3.stp",
+   "set": "nist_ap242",
+   "sha256": "2d05bd399463a9ced7b84a479872a759f170fe92f7a62f8194e83df77f86f117",
+   "bytes": 1946454,
+   "schema": "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 4 1 4 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": true
+  },
+  {
+   "file": "nist_ap242/nist_stc_06_asme1_ap242-e3.stp",
+   "set": "nist_ap242",
+   "sha256": "71777c28da76da0e8a667e4cbe792d5f72c09b5c56440c9744d3d50ca96ecc8d",
+   "bytes": 1006401,
+   "schema": "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 4 1 4 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": true
+  },
+  {
+   "file": "nist_ap242/nist_stc_07_asme1_ap242-e3.stp",
+   "set": "nist_ap242",
+   "sha256": "2dddf9b8894bc241f7ffddf3dc4502baa3d49c374e8784039d14b86473d54832",
+   "bytes": 1945387,
+   "schema": "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF {1 0 10303 442 4 1 4}",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": true
+  },
+  {
+   "file": "nist_ap242/nist_stc_08_asme1_ap242-e3.stp",
+   "set": "nist_ap242",
+   "sha256": "64f24b914910ce8e20c9e4bd59637b4fd155715c7c7b51689466534ed7db1442",
+   "bytes": 2251152,
+   "schema": "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 4 1 4 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": true
+  },
+  {
+   "file": "nist_ap242/nist_stc_09_asme1_ap242-e4.stp",
+   "set": "nist_ap242",
+   "sha256": "41026b1f0d81830c6092b5147e0e084d2fa163169161c31af4ce06493d3c7d33",
+   "bytes": 968495,
+   "schema": "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 7 1 4 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": true
+  },
+  {
+   "file": "nist_ap242/nist_stc_10_asme1_ap242-e2.stp",
+   "set": "nist_ap242",
+   "sha256": "fba4f46cab1ce1402362038036884631b4a41afe1c9efc5681d358c39db7ed5f",
+   "bytes": 4875056,
+   "schema": "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 3 1 4 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": true
+  },
+  {
+   "file": "occt/linkrods.step",
+   "set": "occt",
+   "sha256": "3674e4b01ee0e983c81ed170f0574cda201ad08e0f7b46e05e4f4613400fd5f7",
+   "bytes": 1793282,
+   "schema": "AUTOMOTIVE_DESIGN_CC1 { 1 2 10303 214 -1 1 3 2}",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  },
+  {
+   "file": "text_to_cad/angle-bracket.step",
+   "set": "text_to_cad",
+   "sha256": "c056160beb6f2b6a2551b2449a2a066144f789a91e48661b536a1acb94ab2ba7",
+   "bytes": 33196,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 1,
+   "semantic_pmi": false
+  },
+  {
+   "file": "text_to_cad/circular-flange.step",
+   "set": "text_to_cad",
+   "sha256": "3d8898362219921afa7cf0a18b4afe9a5239070aa5c14b4387ad7767737cf392",
+   "bytes": 39668,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 1,
+   "semantic_pmi": false
+  },
+  {
+   "file": "text_to_cad/electronics-enclosure-base.step",
+   "set": "text_to_cad",
+   "sha256": "8448a2ae72a69f49076cc50ff38807874b90dd2febc9968d763a6a5816670c3e",
+   "bytes": 78596,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 1,
+   "semantic_pmi": false
+  },
+  {
+   "file": "text_to_cad/guide-bar.step",
+   "set": "text_to_cad",
+   "sha256": "aa1e28d6c399932dbe64682f06b77e524500e8397237d2899f3b4ac74dbed26c",
+   "bytes": 81538,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 1,
+   "semantic_pmi": false
+  },
+  {
+   "file": "text_to_cad/l-bracket.step",
+   "set": "text_to_cad",
+   "sha256": "8312c5a3a77427f1dc83016b529f0e929ce0776716e411b85ce58ee0918203e2",
+   "bytes": 91024,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 1,
+   "semantic_pmi": false
+  },
+  {
+   "file": "text_to_cad/motorcycle-shock-absorber.step",
+   "set": "text_to_cad",
+   "sha256": "ac944e901b6b9cf0173ece846f1caa27a565de683105e948189b74a6a3ef09c3",
+   "bytes": 5494526,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "assembly",
+   "assembly_usages": 13,
+   "semantic_pmi": false
+  },
+  {
+   "file": "text_to_cad/mounting-plate.step",
+   "set": "text_to_cad",
+   "sha256": "1e71caba689593eb357ca6ac0108130c2655adfda280909db88f49a8baf3c750",
+   "bytes": 136666,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 1,
+   "semantic_pmi": false
+  },
+  {
+   "file": "text_to_cad/perforated-plate.step",
+   "set": "text_to_cad",
+   "sha256": "796b67866ae0eed937f322432d8d32d6996cab9f359b77f9deaf30fb7e1e5cba",
+   "bytes": 100042,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 1,
+   "semantic_pmi": false
+  },
+  {
+   "file": "text_to_cad/pivot-mount-plate.step",
+   "set": "text_to_cad",
+   "sha256": "181c4eb7d886b9b301a29ef4542445f91ed862057d0fc2ec97def86def21ec26",
+   "bytes": 75103,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "assembly",
+   "assembly_usages": 3,
+   "semantic_pmi": false
+  },
+  {
+   "file": "text_to_cad/stepped-shaft-keyway.step",
+   "set": "text_to_cad",
+   "sha256": "587c4f4eaf5f9c28a74521aac5619b6ea51c0554735cb0bdd3f583d8b7cb9f95",
+   "bytes": 36625,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 1,
+   "semantic_pmi": false
+  },
+  {
+   "file": "ttt_inputs/sm-hanger.step",
+   "set": "ttt_inputs",
+   "sha256": "8247dc2eb7ed6f423fba35b177cc1abeb6358922dab54a486050bfa0ba857f6b",
+   "bytes": 406153,
+   "schema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }",
+   "kind": "part",
+   "assembly_usages": 0,
+   "semantic_pmi": false
+  }
+ ]
+}

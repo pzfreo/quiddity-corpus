@@ -69,3 +69,65 @@ Further MFCAD++ models, identified by their dataset file numbers. They are under
 ### The author's own parts (`gramel`)
 
 Paul Fremantle's own models, under the Apache-2.0 licence of the quiddity projects.
+
+## Sets added from dw-examples and public samples
+
+These sets are unmodified copies of the STEP inputs of [dw-examples](https://github.com/pzfreo/dw-examples)
+(`nist_ap242`, `freecad`, `build123d`, `occt`, `text_to_cad`, `gramil_assembly`) and two public
+samples (`kth`, `caxif`). Each directory's README records where its files come from, with the
+commit and SHA-256 where the source gives them; [`manifest.json`](manifest.json) lists every file
+with its SHA-256. The licence texts that dw-examples carries for these sets are copied into their
+directories.
+
+### NIST MBE PMI test cases in AP242 (`nist_ap242`)
+
+- Source: <https://www.nist.gov/ctl/mbe-pmi-validation-and-conformance-testing-project/mbe-pmi-0>.
+  The FTC and STC files come from `NIST-PMI-STEP-Files.zip` in <https://github.com/usnistgov/SFA>,
+  commit `0e8d700`.
+- Files: CTC-01 to CTC-05, FTC-06, 07, 08, 10 and 11, STC-06 to STC-10, as received, unmodified.
+- Terms: works of the U.S. federal government, not subject to copyright in the United States.
+  NIST requests acknowledgement, which this notice provides, and states that use "does not imply
+  a recommendation or endorsement by NIST".
+
+### FreeCAD parts library (`freecad`)
+
+- Source: <https://github.com/FreeCAD/FreeCAD-library>, commit `f5ca01c`. Only the file names are changed.
+- Licence: Creative Commons Attribution 3.0 Unported (CC-BY-3.0), text in `freecad/LICENSE-CC-BY-3.0.txt`.
+  Each part is copyright its own author, named in `freecad/README.md`.
+- `gantry-plate.step` and `vslot-20x20-100.step` incorporate OpenBuilds designs and are also under
+  CC BY-SA 4.0 (`freecad/gantry-plate.LICENSE`).
+
+### build123d (`build123d`)
+
+- Source: `docs/topology_selection/examples/nema-17-bracket.step` in <https://github.com/gumyr/build123d>, commit `742a3dc`.
+- Licence: Apache License 2.0, copyright the build123d contributors; text in `build123d/LICENSE`.
+
+### Open CASCADE Technology (`occt`)
+
+- Source: `data/step/linkrods.step` in <https://github.com/Open-Cascade-SAS/OCCT>, commit `7fd5997`.
+- Licence: GNU LGPL 2.1 with the Open CASCADE exception, copyright Open CASCADE SAS; texts in
+  `occt/LICENSE_LGPL_21.txt` and `occt/OCCT_LGPL_EXCEPTION.txt`.
+
+### text-to-cad (`text_to_cad`)
+
+- Source: models of <https://github.com/earthtojake/text-to-cad>, as they stand on the branch of
+  its pull request #674 (commit `85d8fdb`). text-to-cad publishes Python models, so these STEP
+  files are exports made with build123d 0.13.0, not original files.
+- Licence: MIT, copyright Thompson Labs LLC; text in `text_to_cad/LICENSE`.
+
+### Gramil marking gauge assembly (`gramil_assembly`)
+
+- Source: Paul Fremantle's <https://github.com/pzfreo/gramil>; the same export as
+  draftwright's `tests/fixtures/assembly/gramil.step.gz`.
+- Licence: Open Community License v1 (OCL v1), text in `gramil_assembly/LICENSE`. **It
+  restricts commercial use and bars automated data mining; it is not an open-source licence.** It
+  is kept as the author's choice for this file, unlike the Apache-2.0 `gramel` parts above.
+
+### KTH sample (`kth`) and CAx-IF sample (`caxif`)
+
+- `kth`: a public sample from KTH, downloaded from STEP Tools' page for the 2012 STEP-NC
+  meeting in Stockholm, <https://downloads.steptools.com/stds/stepnc/2012_stockholm/>.
+- `caxif`: a public sample from the CAx Implementor Forum, listed under "Sample Files" on
+  <https://www.mbx-if.org/home/?p=194>; only the STEP file is included.
+- Terms: neither source states a licence. The files are included unmodified as public samples and
+  are not relicensed by this repository.
