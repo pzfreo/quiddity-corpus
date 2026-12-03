@@ -18,6 +18,7 @@ These files were split out of the Python implementation's `tests/corpus` ([pzfre
 | `cadgenbench` | Generated CADGenBench submissions | 2 / 0 | AP214 | no | Apache-2.0 |
 | `ttt_inputs` | Too Tall Toby / build123d sheet-metal hanger | 1 / 0 | AP214 | no | Apache-2.0 reference |
 | `gramel` | The author's own turned parts | 3 / 0 | AP214 | no | Apache-2.0 |
+| `planex2d_cleanroom` | Our own models of the 31 planex2d 3D practice-exercise parts, with their build123d scripts (see its README) | 33 / 0 | AP214 | no | Apache-2.0; the planex2d exercises are credited |
 | `freecad` | FreeCAD parts library | 16 / 2 | AP214 | no | CC-BY-3.0; two files also CC BY-SA 4.0 |
 | `build123d` | build123d documentation example | 1 / 0 | AP214 | no | Apache-2.0 |
 | `occt` | Open CASCADE Technology sample data | 1 / 0 | AP214 | no | LGPL-2.1 with the Open CASCADE exception |
@@ -35,4 +36,4 @@ readings, and each set's licence. `python3 -I tools/manifest.py --check` fails i
 date. It is separate from the `corpus.json` that quiddity keeps: a consumer that checks the files
 on disk against its own list must add the new files to that list when it moves its pin.
 
-Each set carries its own terms, and not all of them are permissive: the `gramil_assembly` terms restrict commercial use, `freecad` has two CC BY-SA 4.0 files, `occt` is LGPL, and `kth` and `caxif` are public downloads with no licence stated. Check the set before reusing a file outside testing. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Nothing here is part of any published package.
+Each set carries its own terms, and not all of them are permissive: the `gramil_assembly` terms restrict commercial use, `freecad` has two CC BY-SA 4.0 files, `occt` is LGPL, `planex2d_cleanroom` is our own work modelled from the planex2d drawings, none of which is included, and `kth` and `caxif` are public downloads with no licence stated. Check the set before reusing a file outside testing. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Nothing here is part of any published package.
