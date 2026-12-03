@@ -31,10 +31,7 @@ SEMANTIC_PMI = [
     b"DATUM(",
     b"DATUM_FEATURE(",
     b"DATUM_SYSTEM(",
-    b"GEOMETRIC_TOLERANCE(",
-    b"GEOMETRIC_TOLERANCE_WITH_DATUM_REFERENCE(",
-    b"POSITION_TOLERANCE(",
-    b"FLATNESS_TOLERANCE(",
+    b"_TOLERANCE(",  # every geometric tolerance entity, simple or complex
     b"SHAPE_DIMENSION_REPRESENTATION(",
 ]
 

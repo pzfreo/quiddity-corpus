@@ -4,7 +4,7 @@ STEP test corpora shared by [quiddity](https://github.com/pzfreo/quiddity) and [
 
 These files were split out of the Python implementation's `tests/corpus` ([pzfreo/quiddity-python](https://github.com/pzfreo/quiddity-python), then named pzfreo/quiddity), with history kept, when it was retired in favour of the Rust one. Their content is identical to `tests/corpus` at its commit `6d544e0`, the revision the Rust repository's CI (then quiddity-rust) pinned.
 
-`nist_ap242`, `freecad`, `build123d`, `occt`, `text_to_cad` and `gramil_assembly` are the STEP inputs of [dw-examples](https://github.com/pzfreo/dw-examples), copied unmodified with their licences and READMEs (only the references to dw-examples' drawings are removed from the READMEs); `kth` and `caxif` are two public samples. `gramil_assembly` is the author's own gramil assembly, which is under a different licence from the author's `gramel` parts. Draftwright and the editor use the corpus too, but nothing in them points at it yet.
+`nist_ap242`, `freecad`, `build123d`, `occt`, `text_to_cad` and `gramil_assembly` are the STEP inputs of [dw-examples](https://github.com/pzfreo/dw-examples), copied unmodified with their licences and READMEs. The `freecad` and `text_to_cad` READMEs lose only their references to dw-examples' drawings; the `nist_ap242` README is rewritten for the corpus and adds the CTC-01…05 hashes; `kth` and `caxif` are two public samples. `gramil_assembly` is the author's own gramil assembly, which is under a different licence from the author's `gramel` parts. Draftwright and the editor use the corpus too, but nothing in them points at it yet.
 
 | Directory | What it is | Parts / assemblies | AP, edition | Semantic PMI | Licence |
 |---|---|---|---|---|---|
