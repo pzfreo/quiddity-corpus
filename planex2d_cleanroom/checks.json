@@ -1,0 +1,354 @@
+[
+ {
+  "file": "angle-bracket.step",
+  "solids": 1,
+  "volume_mm3": 55904.177,
+  "centre_of_mass": [
+   0.0,
+   25.199,
+   16.027
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "clevis.step",
+  "solids": 1,
+  "volume_mm3": 41414.833,
+  "centre_of_mass": [
+   0.0,
+   0.0,
+   21.436
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "column-base.step",
+  "solids": 1,
+  "volume_mm3": 90991.713,
+  "centre_of_mass": [
+   0.0,
+   0.0,
+   11.208
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "compression-spring.step",
+  "solids": 1,
+  "volume_mm3": 1242.451,
+  "centre_of_mass": [
+   -0.112,
+   0.0,
+   20.4
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "connecting-rod.step",
+  "solids": 1,
+  "volume_mm3": 35378.877,
+  "centre_of_mass": [
+   32.132,
+   0.0,
+   0.0
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "control-knob.step",
+  "solids": 1,
+  "volume_mm3": 14557.736,
+  "centre_of_mass": [
+   0.0,
+   -0.01,
+   8.178
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "corner-block.step",
+  "solids": 1,
+  "volume_mm3": 158500.0,
+  "centre_of_mass": [
+   39.692,
+   25.189,
+   19.846
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "elbow-duct.step",
+  "solids": 1,
+  "volume_mm3": 127562.874,
+  "centre_of_mass": [
+   44.326,
+   0.0,
+   86.19
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "enclosure.step",
+  "solids": 1,
+  "volume_mm3": 43391.445,
+  "centre_of_mass": [
+   0.0,
+   0.0,
+   12.22
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "fork-lever.step",
+  "solids": 1,
+  "volume_mm3": 91588.737,
+  "centre_of_mass": [
+   31.411,
+   0.0,
+   0.0
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "guide-block.step",
+  "solids": 1,
+  "volume_mm3": 211274.868,
+  "centre_of_mass": [
+   0.0,
+   0.0,
+   18.965
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "handwheel.step",
+  "solids": 1,
+  "volume_mm3": 85403.558,
+  "centre_of_mass": [
+   0.0,
+   0.0,
+   0.593
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "hex-standoff.step",
+  "solids": 1,
+  "volume_mm3": 643.503,
+  "centre_of_mass": [
+   0.0,
+   0.0,
+   9.102
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "impeller.step",
+  "solids": 1,
+  "volume_mm3": 85151.418,
+  "centre_of_mass": [
+   0.0,
+   -0.039,
+   6.559
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "inclined-block.step",
+  "solids": 1,
+  "volume_mm3": 115043.338,
+  "centre_of_mass": [
+   36.366,
+   20.0,
+   19.895
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "manifold-block.step",
+  "solids": 1,
+  "volume_mm3": 131484.025,
+  "centre_of_mass": [
+   34.906,
+   24.974,
+   19.897
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "pillow-block.step",
+  "solids": 1,
+  "volume_mm3": 194804.865,
+  "centre_of_mass": [
+   0.0,
+   0.0,
+   25.366
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "pipe-flange.step",
+  "solids": 1,
+  "volume_mm3": 195251.554,
+  "centre_of_mass": [
+   0.0,
+   0.0,
+   18.578
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "pump-cover.step",
+  "solids": 1,
+  "volume_mm3": 75870.405,
+  "centre_of_mass": [
+   -0.705,
+   0.0,
+   7.615
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "pump-housing.step",
+  "solids": 1,
+  "volume_mm3": 281671.795,
+  "centre_of_mass": [
+   0.0,
+   0.0,
+   14.065
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "pump-rotors-drive.step",
+  "solids": 1,
+  "volume_mm3": 27341.903,
+  "centre_of_mass": [
+   0.0,
+   0.059,
+   20.253
+  ],
+  "integration": "default"
+ },
+ {
+  "file": "pump-rotors-idler.step",
+  "solids": 1,
+  "volume_mm3": 20367.838,
+  "centre_of_mass": [
+   0.0,
+   0.0,
+   10.312
+  ],
+  "integration": "default"
+ },
+ {
+  "file": "rocker.step",
+  "solids": 1,
+  "volume_mm3": 107811.315,
+  "centre_of_mass": [
+   13.224,
+   22.134,
+   0.0
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "saddle-support.step",
+  "solids": 1,
+  "volume_mm3": 142870.061,
+  "centre_of_mass": [
+   0.0,
+   0.0,
+   15.169
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "shaft-collar.step",
+  "solids": 1,
+  "volume_mm3": 10502.002,
+  "centre_of_mass": [
+   -0.31,
+   -1.113,
+   0.0
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "sheet-metal-bracket.step",
+  "solids": 1,
+  "volume_mm3": 3198.772,
+  "centre_of_mass": [
+   12.379,
+   7.214,
+   0.0
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "spur-gear.step",
+  "solids": 1,
+  "volume_mm3": 40092.742,
+  "centre_of_mass": [
+   0.0,
+   -0.16,
+   14.429
+  ],
+  "integration": "default"
+ },
+ {
+  "file": "square-to-round.step",
+  "solids": 1,
+  "volume_mm3": 205450.908,
+  "centre_of_mass": [
+   0.0,
+   0.0,
+   51.675
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "step-block.step",
+  "solids": 1,
+  "volume_mm3": 107554.425,
+  "centre_of_mass": [
+   46.441,
+   25.305,
+   16.819
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "stepped-shaft.step",
+  "solids": 1,
+  "volume_mm3": 50966.992,
+  "centre_of_mass": [
+   58.575,
+   -0.237,
+   0.0
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "twisted-impeller.step",
+  "solids": 1,
+  "volume_mm3": 108387.076,
+  "centre_of_mass": [
+   0.0,
+   -0.041,
+   9.976
+  ],
+  "integration": "adaptive 1e-9"
+ },
+ {
+  "file": "v-belt-pulley.step",
+  "solids": 1,
+  "volume_mm3": 92326.7,
+  "centre_of_mass": [
+   25.994,
+   -0.087,
+   0.0
+  ],
+  "integration": "adaptive 1e-9"
+ }
+]

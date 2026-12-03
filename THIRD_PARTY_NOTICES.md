@@ -131,3 +131,20 @@ directories.
   <https://www.mbx-if.org/home/?p=194>; only the STEP file is included.
 - Terms: neither source states a licence. The files are included unmodified as public samples and
   are not relicensed by this repository.
+
+## Our models of the planex2d exercise parts (`planex2d_cleanroom`)
+
+- Our own work, under this project's Apache-2.0 licence (`planex2d_cleanroom/LICENSE`): 31 parts
+  modelled in build123d, with their scripts and STEP files.
+- Credit: modelled from the published drawings of the 3D practice exercises of planex2d
+  (<https://planex2d.org>), copyright 2026 Sebastian Hirnschall. Each part's exercise is named
+  and linked in `planex2d_cleanroom/README.md`.
+- Terms of the source: planex2d's notices (<https://planex2d.org/docs/core/notices.html>) put the
+  exercises' text, drawings, figures, solution code and model files under CC BY-NC-SA 4.0, and state
+  that "the parts the exercises describe ... are not covered by this license" and that you are free
+  to make your own drawings and exercises of the same or similar parts.
+- What this set contains: no planex2d drawing, solution code, STEP or DXF file, and no text from an
+  exercise page. The drawings were read as the specification; no planex2d solution code, STEP or DXF
+  file was used. The volumes and centres of mass in the set are computed from our own files; the
+  figures published for the exercises are not reproduced.
+

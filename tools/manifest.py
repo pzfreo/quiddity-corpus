@@ -46,6 +46,7 @@ SETS = {
     "cadgenbench_inputs": ("CADGenBench public editing inputs", "ODC-BY"),
     "cadgenbench": ("Generated CADGenBench submissions", "Apache-2.0"),
     "ttt_inputs": ("Too Tall Toby / build123d sheet-metal hanger", "Apache-2.0"),
+    "planex2d_cleanroom": ("Our own models of the planex2d practice-exercise parts, built from the published drawings", "Apache-2.0"),
     "gramel": ("The author's own turned parts", "Apache-2.0"),
     "freecad": ("FreeCAD parts library", "CC-BY-3.0; two files also CC BY-SA 4.0"),
     "build123d": ("build123d documentation example", "Apache-2.0"),
